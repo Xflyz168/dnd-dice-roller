@@ -1,0 +1,14 @@
+/home/sviat168/Documents/Projects/Training/training1/bin/Debug/net10.0/training1
+/home/sviat168/Documents/Projects/Training/training1/bin/Debug/net10.0/training1.deps.json
+/home/sviat168/Documents/Projects/Training/training1/bin/Debug/net10.0/training1.runtimeconfig.json
+/home/sviat168/Documents/Projects/Training/training1/bin/Debug/net10.0/training1.dll
+/home/sviat168/Documents/Projects/Training/training1/bin/Debug/net10.0/training1.pdb
+/home/sviat168/Documents/Projects/Training/training1/obj/Debug/net10.0/training1.GeneratedMSBuildEditorConfig.editorconfig
+/home/sviat168/Documents/Projects/Training/training1/obj/Debug/net10.0/training1.AssemblyInfoInputs.cache
+/home/sviat168/Documents/Projects/Training/training1/obj/Debug/net10.0/training1.AssemblyInfo.cs
+/home/sviat168/Documents/Projects/Training/training1/obj/Debug/net10.0/training1.csproj.CoreCompileInputs.cache
+/home/sviat168/Documents/Projects/Training/training1/obj/Debug/net10.0/training1.dll
+/home/sviat168/Documents/Projects/Training/training1/obj/Debug/net10.0/refint/training1.dll
+/home/sviat168/Documents/Projects/Training/training1/obj/Debug/net10.0/training1.pdb
+/home/sviat168/Documents/Projects/Training/training1/obj/Debug/net10.0/training1.genruntimeconfig.cache
+/home/sviat168/Documents/Projects/Training/training1/obj/Debug/net10.0/ref/training1.dll
