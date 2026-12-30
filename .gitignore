@@ -29,6 +29,9 @@ mono_crash.*
 [Rr]eleases/x64/
 bin/x64/
 obj/x64/
+bin/
+obj/
+
 
 [Dd]ebug/x86/
 [Dd]ebugPublic/x86/
@@ -413,7 +416,7 @@ FodyWeavers.xsd
 
 # Built Visual Studio Code Extensions
 *.vsix
-
+training1.csproj
 # Windows Installer files from build outputs
 *.cab
 *.msi
